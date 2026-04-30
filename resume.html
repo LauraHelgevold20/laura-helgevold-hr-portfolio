@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Laura Helgevold | Resume</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      body {
+        background: #f7f4ef;
+      }
+
+      .resume-page {
+        margin: 0 auto;
+        max-width: 980px;
+        padding: 42px 18px 72px;
+      }
+
+      .resume-sheet {
+        background: #fff;
+        border: 1px solid #ded7ce;
+        border-radius: 8px;
+        box-shadow: 0 24px 70px rgba(35, 30, 24, 0.12);
+        padding: clamp(24px, 5vw, 58px);
+      }
+
+      .resume-top {
+        border-bottom: 2px solid #176b62;
+        display: grid;
+        gap: 10px;
+        padding-bottom: 22px;
+      }
+
+      .resume-top h1 {
+        font-size: clamp(2.4rem, 7vw, 4.5rem);
+        margin: 0;
+      }
+
+      .resume-top p,
+      .resume-section p,
+      .resume-section li {
+        color: #4f4943;
+      }
+
+      .resume-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 18px;
+      }
+
+      .resume-section {
+        border-bottom: 1px solid #ded7ce;
+        padding: 28px 0;
+      }
+
+      .resume-section:last-child {
+        border-bottom: 0;
+      }
+
+      .resume-section h2 {
+        color: #176b62;
+        font-size: 1.2rem;
+        margin-bottom: 14px;
+        text-transform: uppercase;
+      }
+
+      .resume-section h3 {
+        margin-bottom: 8px;
+      }
+
+      .resume-list {
+        display: grid;
+        gap: 10px;
+        margin: 0;
+        padding-left: 20px;
+      }
+
+      .skill-columns {
+        display: grid;
+        gap: 12px;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .skill-columns div {
+        background: #dcefe9;
+        border-radius: 8px;
+        color: #0f4842;
+        font-weight: 800;
+        padding: 12px;
+      }
+
+      @media print {
+        .resume-actions {
+          display: none;
+        }
+
+        .resume-page {
+          padding: 0;
+        }
+
+        .resume-sheet {
+          border: 0;
+          box-shadow: none;
+        }
+      }
+
+      @media (max-width: 700px) {
+        .skill-columns {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="resume-page">
+      <div class="resume-actions">
+        <a class="button primary" href="index.html">Back to portfolio</a>
+        <a class="button secondary" href="assets/Laura-Helgevold-Resume.pdf" download>Download PDF</a>
+        <button class="button secondary" type="button" onclick="window.print()">Print</button>
+      </div>
+
+      <article class="resume-sheet">
+        <header class="resume-top">
+          <h1>Laura J. Helgevold</h1>
+          <p>Battle Creek, MI 49014 | (425) 407-2983 | laurapelham91@gmail.com</p>
+          <p><a href="https://linkedin.com/in/laura-helgevold-575775189">linkedin.com/in/laura-helgevold-575775189</a></p>
+          <p><strong>HR Administration | Project Management | Administrative Support</strong></p>
+        </header>
+
+        <section class="resume-section">
+          <h2>Professional Summary</h2>
+          <p>
+            Human Resources professional with an active Secret Security clearance and Navy Veteran experience
+            across HR administration, office management, benefits, training, employee relations, file management,
+            project coordination, process improvement, and executive workforce reporting.
+          </p>
+        </section>
+
+        <section class="resume-section">
+          <h2>Core Strengths</h2>
+          <div class="skill-columns">
+            <div>Workforce Development</div>
+            <div>Talent Acquisition</div>
+            <div>Employee Relations</div>
+            <div>Training and Development</div>
+            <div>Document Processing</div>
+            <div>Salesforce Administration</div>
+            <div>Calendar Management</div>
+            <div>Record Keeping</div>
+            <div>Oral and Written Communication</div>
+          </div>
+        </section>
+
+        <section class="resume-section">
+          <h2>Key Highlights</h2>
+          <ul class="resume-list">
+            <li>Directed workforce development initiatives impacting 5,000+ personnel across multiple commands.</li>
+            <li>Reduced candidate processing time by 40% while increasing enlistment attainment to 105% of assigned goals.</li>
+            <li>Modernized administrative file systems, increasing productivity by 31% and improving record accuracy.</li>
+          </ul>
+        </section>
+
+        <section class="resume-section">
+          <h2>Professional Experience</h2>
+          <h3>United States Navy | Various Global Locations | Feb. 2011 - Jun. 2024</h3>
+          <p><strong>Career Counselor</strong></p>
+          <ul class="resume-list">
+            <li>Conducted 652 career development boards and supported retention of 260 personnel.</li>
+            <li>Led and mentored 72 departmental career counselors providing career, personal, and financial guidance.</li>
+            <li>Delivered monthly career development briefings to senior leaders on retention, advancement, and education trends.</li>
+          </ul>
+          <p><strong>Lead Talent Acquisition Recruiter</strong></p>
+          <ul class="resume-list">
+            <li>Supervised 58 recruiters and supported more than 700 enlistments/contracts.</li>
+            <li>Used outreach, market data, and recruiting strategy to maintain an average attainment rate of 105%.</li>
+            <li>Reduced the time from first contact to contract by 40% through data-driven recruiting improvements.</li>
+          </ul>
+          <p><strong>Administrative Manager</strong></p>
+          <ul class="resume-list">
+            <li>Managed confidential audit files, contracts, bonus payments, scheduling, supplies, and correspondence.</li>
+            <li>Reduced paper usage by 50% and increased office productivity by 31% through a new filing system.</li>
+            <li>Supervised and mentored 80 office assistants maintaining 5,000+ electronic client files with 99% accuracy.</li>
+            <li>Supported Salesforce record migration, workflow rules, validation rules, process builder configurations, and third-party integrations.</li>
+          </ul>
+        </section>
+
+        <section class="resume-section">
+          <h2>Education and Certifications</h2>
+          <ul class="resume-list">
+            <li>Bachelor of Science, Human Resource Management | Post University | June 2026</li>
+            <li>Associate of Science, MRI Technology/Technician | Kellogg Community College</li>
+            <li>Professional in Human Resources (PHR), HRCI | In pursuit</li>
+            <li>Fundamentals of Finance and Accounting for Non-Financial Managers | AMA | Certified</li>
+          </ul>
+        </section>
+
+        <section class="resume-section">
+          <h2>Technical Competencies</h2>
+          <p>Microsoft Office Suite 365, Salesforce, Microsoft Windows</p>
+        </section>
+      </article>
+    </main>
+  </body>
+</html>
